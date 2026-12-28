@@ -5785,7 +5785,7 @@ dependencies = [
  "hex",
  "image",
  "irori-core",
- "read-fonts 0.41.0",
+ "read-fonts 0.47.0",
  "ring",
  "roxmltree 0.21.3",
  "serde",
@@ -9788,6 +9788,20 @@ dependencies = [
  "bytemuck",
  "font-types 0.12.7",
  "once_cell",
+]
+
+[[package]]
+name = "read-fonts"
+version = "0.47.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a39d2f8f681030a7bcbbcf3e8568775ac2393afd51401a2e2133ee89e3953897"
+dependencies = [
+ "bytemuck",
+ "foldhash 0.2.0",
+ "font-types 0.12.7",
+ "once_cell",
+ "smallvec",
+ "yoke",
 ]
 
 [[package]]
